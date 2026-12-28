@@ -1,0 +1,1 @@
+../src/pkg-maplibre-gl-native/rpm/maplibre-gl-native.spec

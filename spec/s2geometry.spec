@@ -1,1 +1,1 @@
-../src/s2geometry/rpm/s2geometry.spec
+../src/pkg-s2geometry/rpm/s2geometry.spec
