@@ -7,9 +7,6 @@
 [submodule "src/pure-maps"]
 	path = src/pure-maps
 	url = https://github.com/rinigus/pure-maps
-[submodule "src/pkg-kyotocabinet"]
-	path = src/pkg-kyotocabinet
-	url = https://github.com/rinigus/pkg-kyotocabinet
 [submodule "src/pkg-libmicrohttpd"]
 	path = src/pkg-libmicrohttpd
 	url = https://github.com/sailfishos-chum/libmicrohttpd
@@ -31,3 +28,6 @@
 [submodule "src/pkg-s2geometry"]
 	path = src/pkg-s2geometry
 	url = https://github.com/sailfishos-chum/s2geometry.git
+[submodule "src/pkg-kyotocabinet"]
+	path = src/pkg-kyotocabinet
+	url = https://github.com/rinigus/pkg-kyotocabinet.git
